@@ -1,0 +1,201 @@
+universal_metrics:
+  General:
+    - All Players Season__Normal Position
+    - All Players Season__Minutes Played
+    - All Players Season__Appearances
+  Attack:
+    - Carries__Carries
+    - Carries__Carry Metres Made
+    - Passes__Passes
+    - Carries__Post Contact Metres
+    - All Players Season__Try Scored
+    - All Players Season__Points
+    - Passes__Break Assist
+    - Carries__Offload
+    - Passes__Try Assist
+    - Carries__Defender Beaten
+    - Carries__Clean Break
+  Defence:
+    - Tackles__Tackle Turnover Won
+    - Tackles__Dominant Tackle Percent
+    - Tackles__Total Attempted Tackles
+    - Tackles__Percent Tackle Made
+    - Turnover Won__Turnover Won
+  Breakdown:
+    - Ruck Entries__Attacking Ruck Entries
+    - Ruck Entries__Defensive Ruck Entries
+    - Turnover Won__Jackal Penalty Won
+    - Turnover Won__Jackal Turnover Won
+  
+  Discipline:
+    - Pens Conceded__Penalty Conceded
+    - Pens Conceded__Yellow Card
+    - Pens Conceded__Red Card
+
+  Error Rate:
+    - Turnover Conceded__Total Turnovers
+    - Turnover Conceded__Percent Unforced
+    - Turnover Conceded__Handling Error
+
+
+position_groups:
+  fly-half:
+    positions: ["fly-half"]
+    metrics:
+      Kicking:
+        - Kicks__Kicks In Play
+        - Kicks__Total Kick In Play Metres
+        - Kicks__Kick Box
+        - Kicks__Right Foot
+        - Kicks__Left Foot
+        - Passes__Break Assist
+        - Kicks__Retained Kick
+        - Kicks__Fifty Twenty Two Kick
+        - Kicks__Total Restarts
+        - Kicks__Percent Restarts Retained
+
+  fullback:
+    positions: ["fullback"]
+    metrics:
+      Kicking:
+        - Kicks__Kicks In Play
+        - Kicks__Total Kick In Play Metres
+        - Kicks__Kick Box
+        - Kicks__Right Foot
+        - Kicks__Left Foot
+        - Passes__Break Assist
+        - Kicks__Retained Kick
+        - Kicks__Fifty Twenty Two Kick
+        - Kicks__Total Restarts
+        - Kicks__Percent Restarts Retained
+
+  centre:
+    positions: ["centre"]
+    metrics:
+      Kicking:
+        - Kicks__Kicks In Play
+        - Kicks__Total Kick In Play Metres
+        - Kicks__Kick Box
+        - Kicks__Right Foot
+        - Kicks__Left Foot
+        - Passes__Break Assist
+        - Kicks__Retained Kick
+        - Kicks__Fifty Twenty Two Kick
+        - Kicks__Total Restarts
+        - Kicks__Percent Restarts Retained
+
+  wing:
+    positions: ["wing"]
+    metrics:
+      Kicking:
+        - Kicks__Kicks In Play
+        - Kicks__Total Kick In Play Metres
+        - Kicks__Kick Box
+        - Kicks__Right Foot
+        - Kicks__Left Foot
+        - Passes__Break Assist
+        - Kicks__Retained Kick
+        - Kicks__Fifty Twenty Two Kick
+        - Kicks__Total Restarts
+        - Kicks__Percent Restarts Retained
+
+  scrum-half:
+    positions: ["scrum-half"]
+    metrics:
+      Kicking:
+        - Kicks__Kicks In Play
+        - Kicks__Total Kick In Play Metres
+        - Kicks__Kick Box
+        - Kicks__Right Foot
+        - Kicks__Left Foot
+        - Passes__Break Assist
+        - Kicks__Retained Kick
+        - Kicks__Fifty Twenty Two Kick
+        - Kicks__Total Restarts
+        - Kicks__Percent Restarts Retained
+
+  number-8:
+    positions: ["number 8", "no. 8", "8"]
+    metrics:
+      Set Piece:
+        - Lineout Catch__Lo Contest Clean Catch
+        - Lineout Catch__Lo Contest Clean Tap
+        - Lineout Catch__Lo Contest Steal
+      Breakdown:
+        - Turnover Won__Jackal Penalty Won
+        - Turnover Won__Jackal Turnover Won
+      Attack:
+        - Passes__Tip Pass
+        - Carries__Pick And Go
+        - Carries__Pick And Go Metres
+      Defence:
+        - Turnover Won__Tackle Turnover Won
+
+  flanker:
+    positions: ["flanker"]
+    metrics:
+      Set Piece:
+        - Lineout Catch__Lo Contest Clean Catch
+        - Lineout Catch__Lo Contest Clean Tap
+        - Lineout Catch__Lo Contest Steal
+      Breakdown:
+        - Turnover Won__Jackal Penalty Won
+        - Turnover Won__Jackal Turnover Won
+      Attack:
+        - Passes__Tip Pass
+        - Carries__Pick And Go
+        - Carries__Pick And Go Metres
+      Defence:
+        - Turnover Won__Tackle Turnover Won
+
+  lock:
+    positions: ["lock", "second row"]
+    metrics:
+      Set Piece:
+        - Lineout Catch__Lo Contest Clean Catch
+        - Lineout Catch__Lo Contest Clean Tap
+        - Lineout Catch__Lo Contest Steal
+      Breakdown:
+        - Turnover Won__Jackal Penalty Won
+        - Turnover Won__Jackal Turnover Won
+      Attack:
+        - Passes__Tip Pass
+        - Carries__Pick And Go
+        - Carries__Pick And Go Metres
+      Defence:
+        - Turnover Won__Tackle Turnover Won
+
+  prop:
+    positions: ["prop"]
+    metrics:
+      Discipline:
+        - Pens Conceded__Scrum Offence
+      Attack:
+        - Passes__Tip Pass
+        - Carries__Pick And Go
+        - Carries__Pick And Go Metres
+      Breakdown:
+        - Turnover Won__Jackal Penalty Won
+        - Turnover Won__Jackal Turnover Won
+      Defence:
+        - Turnover Won__Tackle Turnover Won
+
+  hooker:
+    positions: ["hooker"]
+    metrics:
+      Set Piece:
+        - Lineout Throws__Total Lineout Throws
+        - Lineout Throws__Lineout Throws Won Percent
+        - Lineout Throws__Throw Front
+        - Lineout Throws__Throw Middle
+        - Lineout Throws__Throw Back
+        - Lineout Throws__Throw15+
+      Attack:
+        - Passes__Tip Pass
+        - Carries__Pick And Go
+        - Carries__Pick And Go Metres
+      Breakdown:
+        - Turnover Won__Jackal Penalty Won
+        - Turnover Won__Jackal Turnover Won
+      Defence:
+        - Turnover Won__Tackle Turnover Won
